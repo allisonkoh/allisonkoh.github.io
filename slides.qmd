@@ -2,7 +2,8 @@
 title: "Slides"
 ---
 
-- [DRAFT Agentic AI Workshop](files/agentic-ai-workshop-draft.html)
+<!-- - [DRAFT Agentic AI Workshop](files/agentic-ai-workshop-draft.html) -->
+- [Conflict Dynamics Pre-Workshop 2026](files/conflict-dynamics-2026.html)
 - [TPSA](files/tpsa.html)
 - [Digital Publics Conference 2026](files/digital-publics-conference.html)
 - [EPSS 2026 Panel: AI Regulation and Platform Governance](files/epss.html)
