@@ -22,6 +22,12 @@ This workshop was made possible through administrative, technical, and logistica
 - Institute for Data and AI: Sam Benkwitz-Bedford, Catherine Fleming, Ruth Bertram
 - Birmingham Environment for Academic Research (BEAR): Aslam Ghumra
 
+## License 
+
+This project is licensed under the terms of the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0) license.
+
+Feel free to use/adapt the teaching materials and cite them, but do not use them commercially/sell them, and share them under the same license.
+
 <!-- ## References 
 
 Alpert, Sophie. 2026. “Why Clay Has an AI Writing Policy.” The GTM with Clay Blog. https://www.clay.com/blog/ai-writing-policy.
