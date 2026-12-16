@@ -77,137 +77,32 @@
     "text": "Web\nI found the following to be helpful in migrating my personal website from distill to Quarto:\n\nCode and content for andrewheiss.com\nPorting a distill blog to quarto by Danielle Navarro\nCustomizing Your Quarto Website by Patrick Mobley\n\nPatrick also provides a good list of examples/inspo.\n\nCustomizing Quarto Websites by Sam Csik"
   },
   {
-    "objectID": "links.html",
-    "href": "links.html",
-    "title": "Links",
+    "objectID": "now.html",
+    "href": "now.html",
+    "title": "Now1",
     "section": "",
-    "text": "SSWPM Intro Python Title Slide\nComptext Intro Python Title Slide\n\n\n\n\n Back to top"
+    "text": "As of June 15, 2026, this is what I’m up to:"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "\nAllison Koh\n",
+    "objectID": "now.html#footnotes",
+    "href": "now.html#footnotes",
+    "title": "Now1",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nhttps://nownownow.com/about↩︎"
+  },
+  {
+    "objectID": "comptext26workshop.html",
+    "href": "comptext26workshop.html",
+    "title": "Workshop: Introduction to Python for Data Management and Analysis",
     "section": "",
-    "text": "Allison Koh\n\n Computational Political Scientist\n\n\n\n\n\n\nHi! I am a Research Fellow in Natural Language Processing at the University of Birmingham’s Centre for Artificial Intelligence in Government. I earned my PhD at the Hertie School’s Centre for International Security in Berlin.\nMy research at the intersection of international relations, political communication, and computational social science focuses on frontier technology governance, nonstate actors in global politics, and institutional opacity. This work is informed by previous experience outside of academia, which includes nonprofit work and a Fulbright English Teaching Assistantship.\n\n\n\n\nBeyond my research, I enjoy teaching myself and others how to code and analyze data. I have taught various data science workshops and am developing resources for integrating AI agents into research workflows. If anything in my teaching portfolio aligns with your organization’s needs, please reach out!\n\n\n\n\n\n\n\nI am currently based in London. Feel free to reach out to discuss opportunities, areas of mutual interest, or to grab a 🍵 or 🍺 around London or Birmingham.\n\n\n\n\n\n\n Back to top"
+    "text": "Hi COMPTEXT workshop participants,\nHere you can find all of the course materials for the Introduction to Python for Data Management and Analysis that took place on April 23, 2026."
   },
   {
-    "objectID": "slides.html",
-    "href": "slides.html",
-    "title": "Slides",
-    "section": "",
-    "text": "Conflict Dynamics Pre-Workshop 2026\nTPSA\nDigital Publics Conference 2026\nEPSS 2026 Panel: AI Regulation and Platform Governance\nEPSS 2026 Showcase: Using AI in Political Science Research  \n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "resources_other.html",
-    "href": "resources_other.html",
-    "title": "Other",
-    "section": "",
-    "text": "Use !important; in CSS style files to override any other style rules applied to an element. It’s not necessarily “best practices” to do so, but easy to implement in a pinch when you can’t be bothered to make sure specific selectors are applied correctly…\ne.g.:\npre {\n  background-color: #f0f0f0 !important; \n}"
-  },
-  {
-    "objectID": "resources_other.html#html5css",
-    "href": "resources_other.html#html5css",
-    "title": "Other",
-    "section": "",
-    "text": "Use !important; in CSS style files to override any other style rules applied to an element. It’s not necessarily “best practices” to do so, but easy to implement in a pinch when you can’t be bothered to make sure specific selectors are applied correctly…\ne.g.:\npre {\n  background-color: #f0f0f0 !important; \n}"
-  },
-  {
-    "objectID": "resources_other.html#markdown",
-    "href": "resources_other.html#markdown",
-    "title": "Other",
-    "section": "Markdown",
-    "text": "Markdown\n\nEmojis"
-  },
-  {
-    "objectID": "resources_other.html#miscellaneous",
-    "href": "resources_other.html#miscellaneous",
-    "title": "Other",
-    "section": "Miscellaneous",
-    "text": "Miscellaneous\n\nSource Code Images\nCreate pretty images of source code here: https://carbon.now.sh/\n\n\nPalette Sites\n\nhttps://coolors.co/\nhttps://pokepalettes.com/\nhttps://colorbrewer2.org/"
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "Email: a.w.koh@bham.ac.uk\n\n\n\n\n\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
-    "section": "",
-    "text": "University of Birmingham\n\nMSc Supervision, AI and Sustainable Development (2025)\n\n\n\nSummer School for Women in Political Methodology\n\nInstructor for short courses on Functional Programming in R and Python for R Users (2025, University of Bremen)\n\n\n\nGESIS Fall Seminar in Computational Social Science\n\nCo-Instructor, Automated Web Data collection in R with Hauke Licht (2023)\n\n\n\nBerlin Graduate School for Global and Transregional Studies\n\nInstructor, A Gentle Introduction to R and RStudio (2023)\n\n\n\nHertie School\n\nCo-Instructor, A Gentle Introduction to LaTeX (2021)\nResearch consultant on statistical computing in R and Python (2019-2021)\nTA, Data Science Workshop Series with Therese Anders and Will Lowe (2020)\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
-    "section": "",
-    "text": "Platformed Power Plays: Authoritarian Adaptations in Foreign Social Media Spaces\nThis dissertation investigated how vulnerabilities in social media companies’ transparency and content moderation policies can benefit the foreign policy interests of authoritarian regimes. It comprises of the three papers listed in the “Research in Progress” section below."
-  },
-  {
-    "objectID": "research.html#dissertation",
-    "href": "research.html#dissertation",
-    "title": "Research",
-    "section": "",
-    "text": "Platformed Power Plays: Authoritarian Adaptations in Foreign Social Media Spaces\nThis dissertation investigated how vulnerabilities in social media companies’ transparency and content moderation policies can benefit the foreign policy interests of authoritarian regimes. It comprises of the three papers listed in the “Research in Progress” section below."
-  },
-  {
-    "objectID": "research.html#publications",
-    "href": "research.html#publications",
-    "title": "Research",
-    "section": "Publications",
-    "text": "Publications\n\nConfererence Proceedings\nKoh, Allison, Daniel Boey, and Hannah Béchara. 2021. “Predicting Policy Domains from Party Manifestos with BERT and Convolutional Neural Networks”. In Proceedings of the 1st Workshop on Computational Linguistics for Political Text Analysis, Düsseldorf, Germany.\n\n\nBook Chapters\nGohdes, Anita, Allison Koh, and Maurice Schumann. “Digital Authoritarianism”. Forthcoming 2025 in the De Gruyter Handbook of Political Control, edited by Jessica Braithwaite and Jennifer Earl.\n\n\nResearch in Progress\nKoh, Allison and Joshua A. Tucker. Transnational Repression at the Margins of Platform Governance: Inequalities in Online Engagement with Uyghur Dissidents.\nKoh, Allison. Digital Transnational Repression in a Distinct Domain: Global Platforms as Arenas of Political Control.\nKoh, Allison. Did Twitter’s Removal of Government and State-Affiliated Media Labels Expand the Influence of State Actors?. (PAP)\n\n\nOutreach Publications\nRitholtz, Samuel, Allison Koh, and Anita R. Gohdes. “Fanning the Flames of Hate: The Transnational Diffusion of Online Anti-LGBT+ Rhetoric and Offline Mobilisation”. The Global Network on Extremism and Technology (GNET) - Gender and Online Extremism Series, 29 Nov 2022."
-  },
-  {
-    "objectID": "violin.html",
-    "href": "violin.html",
-    "title": "Violin 🎻",
-    "section": "",
-    "text": "In a past life, I was a pretty good violinist. I have been playing since I was 2 years old. Some of my career highlights include being a member of New York Youth Symphony (Seasons 48 and 49), serving as concertmaster in several orchestras, winning a concerto competition, managing my own chamber music ensembles, and being a wedding musician. Here are a couple moments from around the peak of my career 😊\n\n\n\n\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "resources_python.html",
-    "href": "resources_python.html",
-    "title": "Python",
-    "section": "",
-    "text": "conda create --name ENVNAME python=3.9.7\nconda activate ENVNAME\nconda deactivate ENVNAME\nEvery time you make a new environment, don’t forget to install git! For my CLI (Anaconda Powershell Prompt for Windows 11):\nconda install git"
-  },
-  {
-    "objectID": "resources_python.html#setting-up-virtual-environments-in-the-cli",
-    "href": "resources_python.html#setting-up-virtual-environments-in-the-cli",
-    "title": "Python",
-    "section": "",
-    "text": "conda create --name ENVNAME python=3.9.7\nconda activate ENVNAME\nconda deactivate ENVNAME\nEvery time you make a new environment, don’t forget to install git! For my CLI (Anaconda Powershell Prompt for Windows 11):\nconda install git"
-  },
-  {
-    "objectID": "resources_python.html#pandas",
-    "href": "resources_python.html#pandas",
-    "title": "Python",
-    "section": "pandas",
-    "text": "pandas\nSet default format for displaying numbers; rounding to the nearest number\npd.options.display.float_format = '{:.0f}'.format"
-  },
-  {
-    "objectID": "resources_python.html#ide-stuff",
-    "href": "resources_python.html#ide-stuff",
-    "title": "Python",
-    "section": "IDE stuff",
-    "text": "IDE stuff\n\nJupyter notebooks with VSCode are normally my go-to, especially if collaborators are comfortable working with Github.\nIf browser-based IDEs aren’t your favorite, Jupyter Ascending seems like a good option for using a text editor of your choice to generate Jupyter notebooks. (note: I haven’t checked this in a while)\nColab is another common tool used; it’s not my preference given the workflow for file management, etc. is very different."
-  },
-  {
-    "objectID": "resources_python.html#pytorch-for-text-classification",
-    "href": "resources_python.html#pytorch-for-text-classification",
-    "title": "Python",
-    "section": "PyTorch for Text Classification",
-    "text": "PyTorch for Text Classification\nUseful resource comparing old torchtext (legacy) to new torchtext: https://lightrun.com/answers/pytorch-text-overview-of-issues-in-torchtext-and-the-plan-for-revamping"
-  },
-  {
-    "objectID": "resources_python.html#file-management-with-pathlib",
-    "href": "resources_python.html#file-management-with-pathlib",
-    "title": "Python",
-    "section": "File management with pathlib",
-    "text": "File management with pathlib\nUse pathlib for relative paths in Python. Docs: https://docs.python.org/3/library/pathlib.html\nStuff to import at the top of the script/NB\nimport pathlib \nfrom pathlib import Path\nThe following lines of code identify a working directory and prints directory name/parent directory.\npath = Path.cwd()\nprint(path)\nprint(path.parent)\nJoining paths: In my workflow, I normally keep the working directory as my code folder and specify the path for storing data collected using relative paths. The following code specifies a path and specifies the file path for the data subdirectory of a project.\ncode_path = Path.cwd()\ndata_path = Path(path.parent, 'data')"
+    "objectID": "comptext26workshop.html#introduction-to-python-for-data-management-and-analysis",
+    "href": "comptext26workshop.html#introduction-to-python-for-data-management-and-analysis",
+    "title": "Workshop: Introduction to Python for Data Management and Analysis",
+    "section": "Introduction to Python for Data Management and Analysis",
+    "text": "Introduction to Python for Data Management and Analysis\n\nCourse preparation\nWe will be using Google Colab for this course. You don’t need to do anything to set this up outside of having a Google account.\nFor applied examples with data, we will be using the Manifesto Project Database. Please download the version 2025a data (csv) from here: https://manifesto-project.wzb.eu/datasets/MPDS2025a.\nWe will review how to load the dataset into Google Colab from your local files during the course.\n\n\nCourse materials\n\nSlides\nHandout\nColab notebook"
   },
   {
     "objectID": "resources_r.html",
@@ -294,32 +189,165 @@
     "text": "RSelenium\nReset port (for error message: Selenium server signals port = 4444 is already in use.) https://stackoverflow.com/questions/74708282/rselenium-is-not-working-when-creating-servers\nlibrary(qdapRegex)\n\n#clear busy port in windows\nport &lt;- 4444L\ntintern &lt;- system(\"netstat -a -n -o\",intern=T)\nirow1 &lt;- grep(as.character(port),tintern)\nif(length(irow1)&gt;0){\n  irow1 &lt;- irow1[1]\n  if(!is.na(irow1)){\n    irow1 &lt;- irow1[1]\n    trow &lt;- tintern[irow1]\n    trow &lt;- trimws(rm_white(trow))\n    tpid &lt;- word(trow,-1,-1) \n    system(paste0(\"taskkill /pid \",tpid,\" /F\"))\n    \n  }\n}"
   },
   {
-    "objectID": "comptext26workshop.html",
-    "href": "comptext26workshop.html",
-    "title": "Workshop: Introduction to Python for Data Management and Analysis",
+    "objectID": "resources_python.html",
+    "href": "resources_python.html",
+    "title": "Python",
     "section": "",
-    "text": "Hi COMPTEXT workshop participants,\nHere you can find all of the course materials for the Introduction to Python for Data Management and Analysis that took place on April 23, 2026."
+    "text": "conda create --name ENVNAME python=3.9.7\nconda activate ENVNAME\nconda deactivate ENVNAME\nEvery time you make a new environment, don’t forget to install git! For my CLI (Anaconda Powershell Prompt for Windows 11):\nconda install git"
   },
   {
-    "objectID": "comptext26workshop.html#introduction-to-python-for-data-management-and-analysis",
-    "href": "comptext26workshop.html#introduction-to-python-for-data-management-and-analysis",
-    "title": "Workshop: Introduction to Python for Data Management and Analysis",
-    "section": "Introduction to Python for Data Management and Analysis",
-    "text": "Introduction to Python for Data Management and Analysis\n\nCourse preparation\nWe will be using Google Colab for this course. You don’t need to do anything to set this up outside of having a Google account.\nFor applied examples with data, we will be using the Manifesto Project Database. Please download the version 2025a data (csv) from here: https://manifesto-project.wzb.eu/datasets/MPDS2025a.\nWe will review how to load the dataset into Google Colab from your local files during the course.\n\n\nCourse materials\n\nSlides\nHandout\nColab notebook"
-  },
-  {
-    "objectID": "now.html",
-    "href": "now.html",
-    "title": "Now1",
+    "objectID": "resources_python.html#setting-up-virtual-environments-in-the-cli",
+    "href": "resources_python.html#setting-up-virtual-environments-in-the-cli",
+    "title": "Python",
     "section": "",
-    "text": "As of June 15, 2026, this is what I’m up to:"
+    "text": "conda create --name ENVNAME python=3.9.7\nconda activate ENVNAME\nconda deactivate ENVNAME\nEvery time you make a new environment, don’t forget to install git! For my CLI (Anaconda Powershell Prompt for Windows 11):\nconda install git"
   },
   {
-    "objectID": "now.html#footnotes",
-    "href": "now.html#footnotes",
-    "title": "Now1",
-    "section": "Footnotes",
-    "text": "Footnotes\n\n\nhttps://nownownow.com/about↩︎"
+    "objectID": "resources_python.html#pandas",
+    "href": "resources_python.html#pandas",
+    "title": "Python",
+    "section": "pandas",
+    "text": "pandas\nSet default format for displaying numbers; rounding to the nearest number\npd.options.display.float_format = '{:.0f}'.format"
+  },
+  {
+    "objectID": "resources_python.html#ide-stuff",
+    "href": "resources_python.html#ide-stuff",
+    "title": "Python",
+    "section": "IDE stuff",
+    "text": "IDE stuff\n\nJupyter notebooks with VSCode are normally my go-to, especially if collaborators are comfortable working with Github.\nIf browser-based IDEs aren’t your favorite, Jupyter Ascending seems like a good option for using a text editor of your choice to generate Jupyter notebooks. (note: I haven’t checked this in a while)\nColab is another common tool used; it’s not my preference given the workflow for file management, etc. is very different."
+  },
+  {
+    "objectID": "resources_python.html#pytorch-for-text-classification",
+    "href": "resources_python.html#pytorch-for-text-classification",
+    "title": "Python",
+    "section": "PyTorch for Text Classification",
+    "text": "PyTorch for Text Classification\nUseful resource comparing old torchtext (legacy) to new torchtext: https://lightrun.com/answers/pytorch-text-overview-of-issues-in-torchtext-and-the-plan-for-revamping"
+  },
+  {
+    "objectID": "resources_python.html#file-management-with-pathlib",
+    "href": "resources_python.html#file-management-with-pathlib",
+    "title": "Python",
+    "section": "File management with pathlib",
+    "text": "File management with pathlib\nUse pathlib for relative paths in Python. Docs: https://docs.python.org/3/library/pathlib.html\nStuff to import at the top of the script/NB\nimport pathlib \nfrom pathlib import Path\nThe following lines of code identify a working directory and prints directory name/parent directory.\npath = Path.cwd()\nprint(path)\nprint(path.parent)\nJoining paths: In my workflow, I normally keep the working directory as my code folder and specify the path for storing data collected using relative paths. The following code specifies a path and specifies the file path for the data subdirectory of a project.\ncode_path = Path.cwd()\ndata_path = Path(path.parent, 'data')"
+  },
+  {
+    "objectID": "violin.html",
+    "href": "violin.html",
+    "title": "Violin 🎻",
+    "section": "",
+    "text": "In a past life, I was a pretty good violinist. I have been playing since I was 2 years old. Some of my career highlights include being a member of New York Youth Symphony (Seasons 48 and 49), serving as concertmaster in several orchestras, winning a concerto competition, managing my own chamber music ensembles, and being a wedding musician. Here are a couple moments from around the peak of my career 😊\n\n\n\n\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Platformed Power Plays: Authoritarian Adaptations in Foreign Social Media Spaces\nThis dissertation investigated how vulnerabilities in social media companies’ transparency and content moderation policies can benefit the foreign policy interests of authoritarian regimes. It comprises of the three papers listed in the “Research in Progress” section below."
+  },
+  {
+    "objectID": "research.html#dissertation",
+    "href": "research.html#dissertation",
+    "title": "Research",
+    "section": "",
+    "text": "Platformed Power Plays: Authoritarian Adaptations in Foreign Social Media Spaces\nThis dissertation investigated how vulnerabilities in social media companies’ transparency and content moderation policies can benefit the foreign policy interests of authoritarian regimes. It comprises of the three papers listed in the “Research in Progress” section below."
+  },
+  {
+    "objectID": "research.html#publications",
+    "href": "research.html#publications",
+    "title": "Research",
+    "section": "Publications",
+    "text": "Publications\n\nConfererence Proceedings\nKoh, Allison, Daniel Boey, and Hannah Béchara. 2021. “Predicting Policy Domains from Party Manifestos with BERT and Convolutional Neural Networks”. In Proceedings of the 1st Workshop on Computational Linguistics for Political Text Analysis, Düsseldorf, Germany.\n\n\nBook Chapters\nGohdes, Anita, Allison Koh, and Maurice Schumann. “Digital Authoritarianism”. Forthcoming 2025 in the De Gruyter Handbook of Political Control, edited by Jessica Braithwaite and Jennifer Earl.\n\n\nResearch in Progress\nKoh, Allison and Joshua A. Tucker. Transnational Repression at the Margins of Platform Governance: Inequalities in Online Engagement with Uyghur Dissidents.\nKoh, Allison. Digital Transnational Repression in a Distinct Domain: Global Platforms as Arenas of Political Control.\nKoh, Allison. Did Twitter’s Removal of Government and State-Affiliated Media Labels Expand the Influence of State Actors?. (PAP)\n\n\nOutreach Publications\nRitholtz, Samuel, Allison Koh, and Anita R. Gohdes. “Fanning the Flames of Hate: The Transnational Diffusion of Online Anti-LGBT+ Rhetoric and Offline Mobilisation”. The Global Network on Extremism and Technology (GNET) - Gender and Online Extremism Series, 29 Nov 2022."
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "University of Birmingham\n\nInstructor, A Gentle Introduction to AI for Academics (2026)\nMSc Supervision, AI and Sustainable Development (2025)\n\n\n\nCOMPTEXT\n\nInstructor, Introduction to Python for Data Management and Analysis (2026)\n\n\n\nSummer School for Women in Political Methodology\n\nInstructor for short courses on Functional Programming in R and Python for R Users (2025, University of Bremen)\n\n\n\nGESIS Fall Seminar in Computational Social Science\n\nCo-Instructor, Automated Web Data collection in R with Hauke Licht (2023)\n\n\n\nBerlin Graduate School for Global and Transregional Studies\n\nInstructor, A Gentle Introduction to R and RStudio (2023)\n\n\n\nHertie School\n\nCo-Instructor, A Gentle Introduction to LaTeX (2021)\nResearch consultant on statistical computing in R and Python (2019-2021)\nTA, Data Science Workshop Series with Therese Anders and Will Lowe (2020)\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Email: a.w.koh@bham.ac.uk\n\n\n\n\n\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "resources_other.html",
+    "href": "resources_other.html",
+    "title": "Other",
+    "section": "",
+    "text": "Use !important; in CSS style files to override any other style rules applied to an element. It’s not necessarily “best practices” to do so, but easy to implement in a pinch when you can’t be bothered to make sure specific selectors are applied correctly…\ne.g.:\npre {\n  background-color: #f0f0f0 !important; \n}"
+  },
+  {
+    "objectID": "resources_other.html#html5css",
+    "href": "resources_other.html#html5css",
+    "title": "Other",
+    "section": "",
+    "text": "Use !important; in CSS style files to override any other style rules applied to an element. It’s not necessarily “best practices” to do so, but easy to implement in a pinch when you can’t be bothered to make sure specific selectors are applied correctly…\ne.g.:\npre {\n  background-color: #f0f0f0 !important; \n}"
+  },
+  {
+    "objectID": "resources_other.html#markdown",
+    "href": "resources_other.html#markdown",
+    "title": "Other",
+    "section": "Markdown",
+    "text": "Markdown\n\nEmojis"
+  },
+  {
+    "objectID": "resources_other.html#miscellaneous",
+    "href": "resources_other.html#miscellaneous",
+    "title": "Other",
+    "section": "Miscellaneous",
+    "text": "Miscellaneous\n\nSource Code Images\nCreate pretty images of source code here: https://carbon.now.sh/\n\n\nPalette Sites\n\nhttps://coolors.co/\nhttps://pokepalettes.com/\nhttps://colorbrewer2.org/"
+  },
+  {
+    "objectID": "slides.html",
+    "href": "slides.html",
+    "title": "Slides",
+    "section": "",
+    "text": "Conflict Dynamics Pre-Workshop 2026\nTPSA\nDigital Publics Conference 2026\nEPSS 2026 Panel: AI Regulation and Platform Governance\nEPSS 2026 Showcase: Using AI in Political Science Research  \n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "\nAllison Koh\n",
+    "section": "",
+    "text": "Allison Koh\n\n Computational Political Scientist\n\n\n\n\n\n\nHi! I am a Research Fellow in Natural Language Processing at the University of Birmingham’s Centre for Artificial Intelligence in Government. I earned my PhD at the Hertie School’s Centre for International Security in Berlin.\nMy research at the intersection of international relations, political communication, and computational social science focuses on frontier technology governance, nonstate actors in global politics, and institutional opacity. This work is informed by previous experience outside of academia, which includes nonprofit work and a Fulbright English Teaching Assistantship.\n\n\n\n\nBeyond my research, I enjoy teaching myself and others how to code and analyze data. I have taught various data science workshops and am developing resources for integrating AI agents into research workflows. If anything in my teaching portfolio aligns with your organization’s needs, please reach out!\n\n\n\n\n\n\n\nI am currently based in London. Feel free to reach out to discuss opportunities, areas of mutual interest, or to grab a 🍵 or 🍺 around London or Birmingham.\n\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "links.html",
+    "href": "links.html",
+    "title": "Links",
+    "section": "",
+    "text": "SSWPM Intro Python Title Slide\nComptext Intro Python Title Slide\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "uob_ai_workshop.html",
+    "href": "uob_ai_workshop.html",
+    "title": "A Gentle Introduction to Agentic AI for Academics",
+    "section": "",
+    "text": "Here you can find all of the course materials/cited resources from the Introduction to Agentic AI for Academics: Principles and Best Practices That Outlast the Hype du Jour workshop that took place on December 2, 2026. Newer versions of this course will appear here as they occur."
+  },
+  {
+    "objectID": "uob_ai_workshop.html#course-materials",
+    "href": "uob_ai_workshop.html#course-materials",
+    "title": "A Gentle Introduction to Agentic AI for Academics",
+    "section": "Course materials",
+    "text": "Course materials\n\nSlides"
+  },
+  {
+    "objectID": "uob_ai_workshop.html#acknowledgments",
+    "href": "uob_ai_workshop.html#acknowledgments",
+    "title": "A Gentle Introduction to Agentic AI for Academics",
+    "section": "Acknowledgments",
+    "text": "Acknowledgments\nThis workshop was made possible through administrative, technical, and logistical support from colleagues across the University of Birmingham:\n\nSchool of Government: Ting Luo, Niheer Dasandi, and Tim Henrichsen\nInstitute for Data and AI: Sam Benkwitz-Bedford\nBirmingham Environment for Academic Research (BEAR): Aslam Ghumra"
+  },
+  {
+    "objectID": "uob_ai_workshop.html#references",
+    "href": "uob_ai_workshop.html#references",
+    "title": "A Gentle Introduction to Agentic AI for Academics",
+    "section": "References",
+    "text": "References\nAlpert, Sophie. 2026. “Why Clay Has an AI Writing Policy.” The GTM with Clay Blog. https://www.clay.com/blog/ai-writing-policy.\nBäckman, Claes. 2026. “Practical AI for Teaching. Session 1: An Introduction to Generative AI.” Workshop slides. https://claesbackman.com/ai_workshop/teaching_session1.html.\nDell’Acqua, Fabrizio, Edward McFowland III, Ethan Mollick, Hila Lifshitz, Katherine C. Kellogg, Saran Rajendran, Lisa Krayer, François Candelon, and Karim R. Lakhani. 2026. “Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality.” Organization Science 37 (2): 403–23. https://doi.org/10.1287/orsc.2025.21838.\nDoshi, Anil R., and Oliver P. Hauser. 2024. “Generative AI Enhances Individual Creativity but Reduces the Collective Diversity of Novel Content.” Science Advances 10 (28): eadn5290. https://doi.org/10.1126/sciadv.adn5290.\nDouglass, Frederick. 1857. “West India Emancipation.” Speech delivered at Canandaigua, New York, 3 August 1857.\nEgami, Naoki, Musashi Hinck, Brandon M. Stewart, and Hanying Wei. 2023. “Using Imperfect Surrogates for Downstream Inference: Design-Based Supervised Learning for Social Science Applications of Large Language Models.” In Advances in Neural Information Processing Systems. Vol. 36. https://proceedings.neurips.cc/paper_files/paper/2023/hash/d862f7f5445255090de13b825b880d59-Abstract.html.\nFeuerriegel, S., C. Barrie, M. J. Crockett, L. K. Globig, K. L. McLoughlin, D.-M. Mirea, A. Spirling, D. Yang, et al. 2026. “A Reporting Checklist for Large Language Models in Behavioural Science.” Nature Human Behaviour. https://doi.org/10.1038/s41562-026-02492-7.\nGilardi, Fabrizio, Meysam Alizadeh, and Maël Kubli. 2023. “ChatGPT Outperforms Crowd Workers for Text-Annotation Tasks.” Proceedings of the National Academy of Sciences 120 (30): e2305016120. https://doi.org/10.1073/pnas.2305016120.\nJurafsky, Daniel, and James H. Martin. 2026. Speech and Language Processing: An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition with Language Models. 3rd ed. https://web.stanford.edu/~jurafsky/slp3/.\nKoh, Allison. 2026. “Are We All System Architects Now? (I Hope Not!): Brief Remarks on Using AI in Political Research Without Losing What Drew Us Away from More Stable Jobs.” AI Showcase at the European Political Science Society (EPSS) Annual Conference. https://allisonkoh.github.io/files/epss-ai-roundtable.html.\nKorinek, Anton. 2023. “Generative AI for Economic Research: Use Cases and Implications for Economists.” Journal of Economic Literature 61 (4): 1281–1317. https://doi.org/10.1257/jel.20231736.\nKuepfer, Andreas. 2026. “From Desktop to Cluster: Scaling Computational Social Science with High-Performance Computing.” GitHub Repository. https://github.com/andreaskuepfer/css-introduction-hpc; GitHub.\nLicht, Hauke, Rupak Sarkar, Patrick Y. Wu, Pranav Goel, Niklas Stoehr, Elliott Ash, and Alexander Miserlis Hoyle. 2025. “Measuring Scalar Constructs in Social Science with LLMs.” In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, 32144–71. https://doi.org/10.18653/v1/2025.emnlp-main.1635.\nManning, Christopher D., Prabhakar Raghavan, and Hinrich Schütze. 2008. Introduction to Information Retrieval. Cambridge University Press. https://doi.org/10.1017/CBO9780511809071.\nPaci, Simone. 2026. “With Great Powers: A Practical Guide to Agentic AI for Social Science Research.” https://simonepaciphd.github.io/with-great-powers/.\nPangakis, Nicholas, Samuel Wolken, and Neil Fasching. 2023. “Automated Annotation with Generative AI Requires Validation.” arXiv preprint arXiv:2306.00176. https://doi.org/10.48550/arXiv.2306.00176.\nSennrich, Rico, Barry Haddow, and Alexandra Birch. 2016. “Neural Machine Translation of Rare Words with Subword Units.” In Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), 1715–25. https://doi.org/10.18653/v1/P16-1162.\nShavit, Yonadav, Sandhini Agarwal, Miles Brundage, et al. 2023. “Practices for Governing Agentic AI Systems.” OpenAI. https://openai.com/index/practices-for-governing-agentic-ai-systems/.\nSwift, Ben. 2026. “LLMs Unplugged: Understand How AI Language Models Work by Building One Yourself.” https://doi.org/10.5281/zenodo.17403824.\nThe Turing Way Community, and Scriberia. 2024. “Illustrations from The Turing Way: Shared Under CC-BY 4.0 for Reuse.” Zenodo. https://doi.org/10.5281/zenodo.3332807.\nTörnberg, Petter. 2024. “Best Practices for Text Annotation with Large Language Models.” Sociologica 18 (2): 67–85. https://doi.org/10.6092/issn.1971-8853/19461.\nZiems, Caleb, William Held, Omar Shaikh, Jiaao Chen, Zhehao Zhang, and Diyi Yang. 2024. “Can Large Language Models Transform Computational Social Science?” Computational Linguistics 50 (1): 237–91. https://doi.org/10.1162/coli_a_00502."
   },
   {
     "objectID": "sswpm.html",

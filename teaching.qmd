@@ -4,8 +4,13 @@ subtitle: "I have taught a range of courses on data analysis and programming, wi
 ---
 
 ### University of Birmingham
-
+ 
+- Instructor, [A Gentle Introduction to AI for Academics ](uob_ai_workshop.html) (2026)
 - MSc Supervision, [AI and Sustainable Development ](https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/ai-and-sustainable-development-msc) (2025)
+
+### [COMPTEXT](https://www.comptextconference.org/) 
+
+- Instructor, [Introduction to Python for Data Management and Analysis](comptext26workshop.html) (2026)
 
 ### [Summer School for Women in Political Methodology](http://summerschoolwpm.org/) 
 
