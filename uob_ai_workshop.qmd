@@ -19,10 +19,10 @@ Here you can find all of the course materials/cited resources from the **Introdu
 This workshop was made possible through administrative, technical, and logistical support from colleagues across the University of Birmingham: 
 
 - School of Government: Ting Luo, Niheer Dasandi, and Tim Henrichsen
-- Institute for Data and AI: Sam Benkwitz-Bedford
+- Institute for Data and AI: Sam Benkwitz-Bedford, Catherine Fleming, Ruth Bertram
 - Birmingham Environment for Academic Research (BEAR): Aslam Ghumra
 
-## References 
+<!-- ## References 
 
 Alpert, Sophie. 2026. “Why Clay Has an AI Writing Policy.” The GTM with Clay Blog. https://www.clay.com/blog/ai-writing-policy.
 
@@ -66,4 +66,4 @@ The Turing Way Community, and Scriberia. 2024. “Illustrations from The Turing 
 
 Törnberg, Petter. 2024. “Best Practices for Text Annotation with Large Language Models.” Sociologica 18 (2): 67–85. https://doi.org/10.6092/issn.1971-8853/19461.
 
-Ziems, Caleb, William Held, Omar Shaikh, Jiaao Chen, Zhehao Zhang, and Diyi Yang. 2024. “Can Large Language Models Transform Computational Social Science?” Computational Linguistics 50 (1): 237–91. https://doi.org/10.1162/coli_a_00502.
+Ziems, Caleb, William Held, Omar Shaikh, Jiaao Chen, Zhehao Zhang, and Diyi Yang. 2024. “Can Large Language Models Transform Computational Social Science?” Computational Linguistics 50 (1): 237–91. https://doi.org/10.1162/coli_a_00502. -->
