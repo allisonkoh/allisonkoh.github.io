@@ -8,7 +8,7 @@ format:
       sidebar-width: 800px
 ---
 
-Here you can find all of the course materials/cited resources from the **Introduction to Agentic AI for Academics: Principles and Best Practices That Outlast the Hype du Jour** workshop that took place on December 2, 2026. Newer versions of this course will appear [here](teaching.html) as they occur. 
+Here you can find all of the course materials/cited resources from the **Introduction to Agentic AI for Academics: Principles and Best Practices That Outlast the Hype du Jour** workshop for faculty/staff at the University of Birmingham's School of Government that took place on December 2, 2026. Newer versions of this course will appear [here](teaching.html) as they occur. 
 
 ## Course materials
 
