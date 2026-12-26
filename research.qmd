@@ -15,7 +15,18 @@ format:
 
 ## Core Research Agenda
 
-<iframe src="files/research-metro-widget.html" class="metro-frame" title="Research portfolio map" loading="eager"></iframe>
+<iframe src="files/research-metro-widget.html" class="metro-frame" title="Research portfolio map" loading="eager" scrolling="no"></iframe>
+
+```{=html}
+<script>
+window.addEventListener("message", e => {
+  if (!e.data || !e.data.metroHeight) return;
+  document.querySelectorAll(".metro-frame").forEach(f => {
+    if (f.contentWindow === e.source) f.style.height = e.data.metroHeight + "px";
+  });
+});
+</script>
+```
 
 Visualization concept inspired by [Metro Sets](https://metrosets.ac.tuwien.ac.at/)
 

@@ -613,6 +613,14 @@ document.addEventListener("keydown", (e) => {
 
 renderLegend();
 renderMap();
+
+// Tell the parent page how tall this widget is, so its window fits exactly
+function postHeight() {
+  const h = document.getElementById("metro-container").getBoundingClientRect().bottom + 16;
+  if (window.parent !== window) window.parent.postMessage({ metroHeight: Math.ceil(h) }, "*");
+}
+new ResizeObserver(postHeight).observe(document.getElementById("metro-container"));
+window.addEventListener("load", postHeight);
 </script>
 </body>
 </html>
