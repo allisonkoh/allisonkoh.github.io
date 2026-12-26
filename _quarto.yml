@@ -61,9 +61,6 @@ website:
         menu: 
         - text: Email
           href: "mailto:a.w.koh@bham.ac.uk"
-        - text: Twitter
-          href: https://twitter.com/allisonwkoh
-          rel: me
         - text: LinkedIn
           href: https://www.linkedin.com/in/allisonkoh/
           rel: me

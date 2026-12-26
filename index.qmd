@@ -143,7 +143,7 @@ I am [currently](now.html) based in London. Feel free to [reach out](mailto:a.w.
   }
   function frame() {
     const dark = document.body.classList.contains('quarto-dark');
-    const col = a => dark ? `rgba(200,240,210,${a})` : `rgba(40,110,70,${a})`;
+    const col = a => dark ? `rgba(200,240,210,${a})` : `rgba(75,29,149,${a})`;
     ctx.clearRect(0, 0, W, H);
     // sparse dotted links between nearby globes
     ctx.setLineDash([2, 6]); ctx.lineWidth = 1;
