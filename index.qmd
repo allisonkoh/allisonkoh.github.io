@@ -141,9 +141,18 @@ I am [currently](now.html) based in London. Feel free to [reach out](mailto:a.w.
       ctx.fillText(shade[Math.min(shade.length - 1, Math.floor(light * shade.length))], g.x + x, g.y + y);
     }
   }
+  function drawBubble(g) {
+    const grad = ctx.createRadialGradient(g.x - g.r * 0.35, g.y - g.r * 0.35, g.r * 0.1, g.x, g.y, g.r);
+    grad.addColorStop(0, 'rgba(255,255,255,0.75)');
+    grad.addColorStop(0.55, 'rgba(95,199,245,0.18)');
+    grad.addColorStop(1, 'rgba(10,123,214,0.45)');
+    ctx.fillStyle = grad; ctx.beginPath(); ctx.arc(g.x, g.y, g.r, 0, 6.283); ctx.fill();
+    ctx.fillStyle = 'rgba(255,255,255,0.9)'; ctx.beginPath();
+    ctx.ellipse(g.x - g.r * 0.38, g.y - g.r * 0.42, g.r * 0.24, g.r * 0.13, -0.7, 0, 6.283); ctx.fill();
+  }
   function frame() {
     const dark = document.body.classList.contains('quarto-dark');
-    const col = a => dark ? `rgba(200,240,210,${a})` : `rgba(75,29,149,${a})`;
+    const col = a => dark ? `rgba(200,240,210,${a})` : `rgba(0,71,160,${a})`;
     ctx.clearRect(0, 0, W, H);
     // sparse dotted links between nearby globes
     ctx.setLineDash([2, 6]); ctx.lineWidth = 1;
@@ -160,7 +169,7 @@ I am [currently](now.html) based in London. Feel free to [reach out](mailto:a.w.
     }
     drawSparks(col);
     for (const g of globes) {
-      drawGlobe(g, col);
+      if (dark) drawGlobe(g, col); else drawBubble(g);
       if (reduce) continue;
       const mx = g.x - mouse.x, my = g.y - mouse.y, md = Math.hypot(mx, my);
       // gentle push away from cursor, spin faster when near

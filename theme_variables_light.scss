@@ -1,13 +1,13 @@
 /*-- scss:defaults --*/
 
 // Navbar customization
-$navbar-bg: #85CED1;  // Pantone 14-4812 Aqua Splash
+$navbar-bg: #5FC7F5;
 
-$body-bg:          #85CED1;
-$body-color:       #1a0933;
-$primary:          #4b1d95;
-$link-color:       #4b1d95;
-$headings-color:   #4b1d95;
+$body-bg:          #E6F8FF;
+$body-color:       #06284A;
+$primary:          #0047A0;
+$link-color:       #0047A0;
+$headings-color:   #0047A0;
 
 
 // Fonts
@@ -22,7 +22,7 @@ $h4-font-size:            1.5rem !default;
 $h5-font-size:            1.5rem !default;
 
 // $success:       #ea00d9;
-$success:       #8a0f4f;
+$success:       #1F5C00;
 
 
 .navbar{
@@ -41,19 +41,19 @@ $success:       #8a0f4f;
 }
 
 .menu-text { 
-  color: #1a0933;
+  color: #06284A;
 }
 
 .nav-link {
-  color: #1a0933;
+  color: #06284A;
 }
 
 .navbar-nav {
     --bs-nav-link-padding-x: 0;
     --bs-nav-link-padding-y: 0.5rem;
     --bs-nav-link-font-weight: ;
-    --bs-nav-link-font-color: #1a0933 !important;
-    --bs-nav-link-color: #1a0933 !important;
+    --bs-nav-link-font-color: #06284A !important;
+    --bs-nav-link-color: #06284A !important;
     --bs-nav-link-hover-color: var(--bs-navbar-hover-color);
     --bs-nav-link-disabled-color: var(--bs-navbar-disabled-color);
     display: flex
@@ -68,14 +68,14 @@ $success:       #8a0f4f;
 
 /* Make the toggle icon black in light mode while keeping the same icon */
 .quarto-color-scheme-toggle:not(.alternate) .bi::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><path fill="%231a0933" d="M0 8a5 5 0 0 0 5 5h6a5 5 0 0 0 0-10H5a5 5 0 0 0-5 5z"/><circle fill="white" cx="5" cy="8" r="4"/></svg>') !important;
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><path fill="%2306284A" d="M0 8a5 5 0 0 0 5 5h6a5 5 0 0 0 0-10H5a5 5 0 0 0-5 5z"/><circle fill="white" cx="5" cy="8" r="4"/></svg>') !important;
 }
 
 /* Make the search icon black */
 .aa-SubmitIcon {
-  fill: #1a0933;
+  fill: #06284A;
 }
 
 /*-- scss:rules --*/
-h1, h2, h3, h4, h5, h6 { color: #4b1d95; }
-.nav-footer, .nav-footer a { color: #0b4f4a; }
+h1, h2, h3, h4, h5, h6 { color: #0047A0; }
+.nav-footer, .nav-footer a { color: #06284A; }

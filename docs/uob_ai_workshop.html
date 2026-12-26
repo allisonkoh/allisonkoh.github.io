@@ -271,8 +271,19 @@ input, textarea { cursor: text; }
 
 <!-- Ghost cursor trail: https://github.com/tholman/cursor-effects (MIT) -->
 <script type="module">
-  import { ghostCursor } from "https://unpkg.com/cursor-effects@1.0.18/dist/esm.js";
-  new ghostCursor({ image: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAo0lEQVR4nO2WMQ6AIAxFweg1nFhYGb1/GF1dnLgGA05dEIImpS3GNxIIn0cJ1S6GpArsy6pL49hMFJs8CmCNV9Z4vgBcVAO4GFKtPkgCUHELkNdCbxPyDABUJuQaAHqbkG8A6GViHAMAtonxDABYvye7gfntguPcUAOMYyA/OVbPKM9AftLefaIcA63qBhPfewW1aqboiJWSYKA1AfvOc9gN/FzqOkqgzfoGGwAAAABJRU5ErkJggg==" });
+  import { ghostCursor, bubbleCursor } from "https://unpkg.com/cursor-effects@1.0.18/dist/esm.js";
+  let trail, isDark;
+  function setTrail() {
+    const dark = document.body.classList.contains("quarto-dark");
+    if (dark === isDark) return;
+    isDark = dark;
+    if (trail) trail.destroy();
+    trail = dark
+      ? new ghostCursor({ image: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAo0lEQVR4nO2WMQ6AIAxFweg1nFhYGb1/GF1dnLgGA05dEIImpS3GNxIIn0cJ1S6GpArsy6pL49hMFJs8CmCNV9Z4vgBcVAO4GFKtPkgCUHELkNdCbxPyDABUJuQaAHqbkG8A6GViHAMAtonxDABYvye7gfntguPcUAOMYyA/OVbPKM9AftLefaIcA63qBhPfewW1aqboiJWSYKA1AfvOc9gN/FzqOkqgzfoGGwAAAABJRU5ErkJggg==" })
+      : new bubbleCursor({ fillColor: "#d8f1ff", strokeColor: "#0a7bd6" });
+  }
+  setTrail();
+  new MutationObserver(setTrail).observe(document.body, { attributes: true, attributeFilter: ["class"] });
 </script>
 
 

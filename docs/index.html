@@ -271,8 +271,19 @@ input, textarea { cursor: text; }
 
 <!-- Ghost cursor trail: https://github.com/tholman/cursor-effects (MIT) -->
 <script type="module">
-  import { ghostCursor } from "https://unpkg.com/cursor-effects@1.0.18/dist/esm.js";
-  new ghostCursor({ image: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAo0lEQVR4nO2WMQ6AIAxFweg1nFhYGb1/GF1dnLgGA05dEIImpS3GNxIIn0cJ1S6GpArsy6pL49hMFJs8CmCNV9Z4vgBcVAO4GFKtPkgCUHELkNdCbxPyDABUJuQaAHqbkG8A6GViHAMAtonxDABYvye7gfntguPcUAOMYyA/OVbPKM9AftLefaIcA63qBhPfewW1aqboiJWSYKA1AfvOc9gN/FzqOkqgzfoGGwAAAABJRU5ErkJggg==" });
+  import { ghostCursor, bubbleCursor } from "https://unpkg.com/cursor-effects@1.0.18/dist/esm.js";
+  let trail, isDark;
+  function setTrail() {
+    const dark = document.body.classList.contains("quarto-dark");
+    if (dark === isDark) return;
+    isDark = dark;
+    if (trail) trail.destroy();
+    trail = dark
+      ? new ghostCursor({ image: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAo0lEQVR4nO2WMQ6AIAxFweg1nFhYGb1/GF1dnLgGA05dEIImpS3GNxIIn0cJ1S6GpArsy6pL49hMFJs8CmCNV9Z4vgBcVAO4GFKtPkgCUHELkNdCbxPyDABUJuQaAHqbkG8A6GViHAMAtonxDABYvye7gfntguPcUAOMYyA/OVbPKM9AftLefaIcA63qBhPfewW1aqboiJWSYKA1AfvOc9gN/FzqOkqgzfoGGwAAAABJRU5ErkJggg==" })
+      : new bubbleCursor({ fillColor: "#d8f1ff", strokeColor: "#0a7bd6" });
+  }
+  setTrail();
+  new MutationObserver(setTrail).observe(document.body, { attributes: true, attributeFilter: ["class"] });
 </script>
 
 
@@ -516,9 +527,18 @@ Allison Koh
       ctx.fillText(shade[Math.min(shade.length - 1, Math.floor(light * shade.length))], g.x + x, g.y + y);
     }
   }
+  function drawBubble(g) {
+    const grad = ctx.createRadialGradient(g.x - g.r * 0.35, g.y - g.r * 0.35, g.r * 0.1, g.x, g.y, g.r);
+    grad.addColorStop(0, 'rgba(255,255,255,0.75)');
+    grad.addColorStop(0.55, 'rgba(95,199,245,0.18)');
+    grad.addColorStop(1, 'rgba(10,123,214,0.45)');
+    ctx.fillStyle = grad; ctx.beginPath(); ctx.arc(g.x, g.y, g.r, 0, 6.283); ctx.fill();
+    ctx.fillStyle = 'rgba(255,255,255,0.9)'; ctx.beginPath();
+    ctx.ellipse(g.x - g.r * 0.38, g.y - g.r * 0.42, g.r * 0.24, g.r * 0.13, -0.7, 0, 6.283); ctx.fill();
+  }
   function frame() {
     const dark = document.body.classList.contains('quarto-dark');
-    const col = a => dark ? `rgba(200,240,210,${a})` : `rgba(75,29,149,${a})`;
+    const col = a => dark ? `rgba(200,240,210,${a})` : `rgba(0,71,160,${a})`;
     ctx.clearRect(0, 0, W, H);
     // sparse dotted links between nearby globes
     ctx.setLineDash([2, 6]); ctx.lineWidth = 1;
@@ -535,7 +555,7 @@ Allison Koh
     }
     drawSparks(col);
     for (const g of globes) {
-      drawGlobe(g, col);
+      if (dark) drawGlobe(g, col); else drawBubble(g);
       if (reduce) continue;
       const mx = g.x - mouse.x, my = g.y - mouse.y, md = Math.hypot(mx, my);
       // gentle push away from cursor, spin faster when near
