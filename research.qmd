@@ -1,6 +1,6 @@
 ---
 title: "Research"
-subtitle: "Updated August 11, 2025"
+subtitle: "Updated December 26, 2026"
 format: 
   html: 
     page-layout: full
@@ -13,27 +13,34 @@ format:
 
 *Platformed Power Plays: Authoritarian Adaptations in Foreign Social Media Spaces*
 
-This dissertation investigated how vulnerabilities in social media companies’ transparency and content moderation policies can benefit the foreign policy interests of authoritarian regimes. It comprises of the three papers listed in the "Research in Progress" section below. 
+This dissertation investigated how vulnerabilities in social media companies’ transparency and content moderation policies can benefit the foreign policy interests of authoritarian regimes. It comprises three of the papers listed in the "Research in Progress" section below. 
 
 ## Publications
 
-### Confererence Proceedings
+### Published
+
+Gohdes, Anita R., **Allison Koh**, and Maurice P. Schumann. 2025. "Digital Authoritarianism". In the *De Gruyter Handbook of Political Control*, edited by Jennifer Earl and Jessica Maves Braithwaite, pp. 75-89. <https://doi.org/10.1515/9783111298559-005>
 
 **Koh, Allison**, Daniel Boey, and Hannah Béchara. 2021. ["Predicting Policy Domains from Party Manifestos with BERT and Convolutional Neural Networks".](https://osf.io/preprints/socarxiv/fjh4q/) In *Proceedings of the 1st Workshop on Computational Linguistics for Political Text Analysis*, Düsseldorf, Germany.
 
-### Book Chapters 
+### Research in Progress / Under Review 
 
-Gohdes, Anita, **Allison Koh**, and Maurice Schumann. “Digital Authoritarianism”. Forthcoming 2025 in
-the _De Gruyter Handbook of Political Control_, edited by Jessica Braithwaite and Jennifer Earl.
-
-### Research in Progress
-
-**Koh, Allison** and Joshua A. Tucker. *Transnational Repression at the Margins of Platform Governance: Inequalities in Online Engagement with Uyghur Dissidents*.
+**Koh, Allison**, Ting Luo, and Tim Henrichsen. *How Digital Publics Adapt Under Platform Disruption: Contentious Publicness in Action Across TikTok-to-RedNote Migration Discussions*.
 
 **Koh, Allison**. *Digital Transnational Repression in a Distinct Domain: Global Platforms as Arenas of Political Control*.
 
-**Koh, Allison**. *Did Twitter's Removal of Government and State-Affiliated Media Labels Expand the Influence of State Actors?*. ([PAP](https://osf.io/4jxwt/))
+**Koh, Allison**, Paulina Garcia-Corral, and Martin Wählisch. *Big Tech and Global Security: How Frontier AI Labs Frame Their Role in Conflict and Cooperation*.
 
-### Outreach Publications
+**Koh, Allison**. *How Reversals in Platform Transparency Bolster the Online Presence of Authoritarian Regimes: Evidence from Twitter's Policy Changes for State-Affiliated Media*. ([PAP](https://osf.io/4jxwt/))
+
+**Koh, Allison** and Joshua A. Tucker. *Transnational Repression at the Margins of Platform Governance: Inequalities in Online Engagement with Uyghur Dissidents*.
+
+Dasandi, Niheer, **Allison Koh**, and Neil J. Mitchell. *Blame, Misplaced Loyalty, and Accountability for U.S. War Crimes in Iraq and Afghanistan*.
+
+Ksatryo, Paxia, Oguzhan Turkoglu, **Allison Koh**, and Anita R. Gohdes. *Keeping Up with Armenia: The Effects of Kim Kardashian's Advocacy on Armenian Conflict Visibility and Collective Action*.
+
+**Koh, Allison**, Ting Luo, and Tim Henrichsen. *The Publicness of Politics on TikTok*.
+
+### Commentary
 
 Ritholtz, Samuel, **Allison Koh**, and Anita R. Gohdes. ["Fanning the Flames of Hate: The Transnational Diffusion of Online Anti-LGBT+ Rhetoric and Offline Mobilisation"](https://gnet-research.org/2022/11/29/fanning-the-flames-of-hate-the-transnational-diffusion-of-online-anti-lgbt-rhetoric-and-offline-mobilisation-2/). *The Global Network on Extremism and Technology (GNET) - Gender and Online Extremism Series*, 29 Nov 2022.
