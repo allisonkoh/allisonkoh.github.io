@@ -1,6 +1,6 @@
 ---
 title: "Research"
-subtitle: "Updated December 26, 2026"
+# subtitle: "Updated December 26, 2026"
 format: 
   html: 
     page-layout: full
@@ -9,11 +9,15 @@ format:
 
 ---
 
-## Dissertation
+::: {.bento-card}
 
-*Platformed Power Plays: Authoritarian Adaptations in Foreign Social Media Spaces*
+::: {.panel-tabset}
 
-This dissertation investigated how vulnerabilities in social media companies’ transparency and content moderation policies can benefit the foreign policy interests of authoritarian regimes. It comprises three of the papers listed in the "Research in Progress" section below. 
+## Core Research Agenda
+
+<iframe src="files/research-metro-widget.html" class="metro-frame" title="Research portfolio map" loading="eager"></iframe>
+
+Visualization concept inspired by [Metro Sets](https://metrosets.ac.tuwien.ac.at/)
 
 ## Publications
 
@@ -25,22 +29,33 @@ Gohdes, Anita R., **Allison Koh**, and Maurice P. Schumann. 2025. "Digital Autho
 
 ### Research in Progress / Under Review 
 
-**Koh, Allison**, Ting Luo, and Tim Henrichsen. *How Digital Publics Adapt Under Platform Disruption: Contentious Publicness in Action Across TikTok-to-RedNote Migration Discussions*.
+**Koh, Allison**, Ting Luo, and Tim Henrichsen. *How Digital Publics Adapt Under Platform Disruption: Contentious Publicness in Action Across TikTok-to-RedNote Migration Discussions*. ([Slides](files/tpsa.html))
 
-**Koh, Allison**. *Digital Transnational Repression in a Distinct Domain: Global Platforms as Arenas of Political Control*.
+**Koh, Allison**. *Digital Transnational Repression and the Limits of Political Control on Global Platforms*.
 
 **Koh, Allison**, Paulina Garcia-Corral, and Martin Wählisch. *Big Tech and Global Security: How Frontier AI Labs Frame Their Role in Conflict and Cooperation*.
 
-**Koh, Allison**. *How Reversals in Platform Transparency Bolster the Online Presence of Authoritarian Regimes: Evidence from Twitter's Policy Changes for State-Affiliated Media*. ([PAP](https://osf.io/4jxwt/))
+**Koh, Allison**. *How Reversals in Platform Transparency Bolster the Online Presence of Authoritarian Regimes: Evidence from Twitter's Policy Changes for State-Affiliated Media*. ([PAP](https://osf.io/4jxwt/), [Slides](files/isa2025.html))
 
-**Koh, Allison** and Joshua A. Tucker. *Transnational Repression at the Margins of Platform Governance: Inequalities in Online Engagement with Uyghur Dissidents*.
+**Koh, Allison** and Joshua A. Tucker. *Transnational Repression at the Margins of Platform Governance: Inequalities in Online Engagement with Uyghur Dissidents*. ([Slides](files/ipsa2025.html))
 
-Dasandi, Niheer, **Allison Koh**, and Neil J. Mitchell. *Blame, Misplaced Loyalty, and Accountability for U.S. War Crimes in Iraq and Afghanistan*.
+Dasandi, Niheer, **Allison Koh**, and Neil J. Mitchell. *Blame, Misplaced Loyalty, and Accountability for U.S. War Crimes in Iraq and Afghanistan*. ([Slides](files/conflict-dynamics-2026.html))
 
 Ksatryo, Paxia, Oguzhan Turkoglu, **Allison Koh**, and Anita R. Gohdes. *Keeping Up with Armenia: The Effects of Kim Kardashian's Advocacy on Armenian Conflict Visibility and Collective Action*.
 
-**Koh, Allison**, Ting Luo, and Tim Henrichsen. *The Publicness of Politics on TikTok*.
+**Koh, Allison**, Ting Luo, and Tim Henrichsen. *The Publicness of Politics on TikTok*. 
 
 ### Commentary
-
 Ritholtz, Samuel, **Allison Koh**, and Anita R. Gohdes. ["Fanning the Flames of Hate: The Transnational Diffusion of Online Anti-LGBT+ Rhetoric and Offline Mobilisation"](https://gnet-research.org/2022/11/29/fanning-the-flames-of-hate-the-transnational-diffusion-of-online-anti-lgbt-rhetoric-and-offline-mobilisation-2/). *The Global Network on Extremism and Technology (GNET) - Gender and Online Extremism Series*, 29 Nov 2022.
+
+:::
+
+:::
+
+<!-- ::: {.bento-card}
+### Dissertation
+
+*Platformed Power Plays: Authoritarian Adaptations in Foreign Social Media Spaces*
+
+This dissertation investigated how vulnerabilities in social media companies’ transparency and content moderation policies can benefit the foreign policy interests of authoritarian regimes. It comprises three of the papers listed in the "Research in Progress" section below.
+::: -->
