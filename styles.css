@@ -115,6 +115,16 @@ body.home.quarto-light main img.img-fluid {
 }
 body.quarto-light .nav-footer, body.quarto-light .nav-footer a { color: #06284A; }
 body.quarto-light footer.footer, body.quarto-light .nav-footer, body.quarto-light .nav-footer > div { background: transparent !important; border: 0 !important; }
+/* Blue Aero cursors by hlark324, CC BY: https://www.rw-designer.com/cursor-set/blue-aero-cursors */
+body.quarto-light { cursor: url(images/cursors/Arrow.png) 0 0, url(images/cursors/Arrow.cur), auto; }
+body.quarto-light a, body.quarto-light button, body.quarto-light [role=button], body.quarto-light summary, body.quarto-light label[for], body.quarto-light .quarto-color-scheme-toggle {
+  cursor: url(images/cursors/Link.png) 5 0, url(images/cursors/Link.cur), pointer; }
+body.quarto-light p, body.quarto-light li, body.quarto-light h1, body.quarto-light h2, body.quarto-light h3, body.quarto-light td, body.quarto-light input[type=text], body.quarto-light input[type=search], body.quarto-light textarea, body.quarto-light pre {
+  cursor: url(images/cursors/IBeam.png) 15 15, url(images/cursors/IBeam.cur), text; }
+body.quarto-light p a, body.quarto-light li a, body.quarto-light h1 a, body.quarto-light h2 a, body.quarto-light h3 a, body.quarto-light td a {
+  cursor: url(images/cursors/Link.png) 5 0, url(images/cursors/Link.cur), pointer; }
+body.quarto-light abbr[title], body.quarto-light [data-bs-toggle=tooltip] { cursor: url(images/cursors/Help.png) 0 7, url(images/cursors/Help.cur), help; }
+body.quarto-light :disabled { cursor: url(images/cursors/Unavailable.png) 0 8, url(images/cursors/Unavailable.cur), not-allowed; }
 body > canvas:not(#ascii-bg) { z-index: 9999; } /* keep cursor trails above the top bar */
 
 /* ---- Research page cards ---- */
