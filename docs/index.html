@@ -690,7 +690,7 @@ Allison Koh
 <p style="margin-bottom: 10pt;">
 </p>
 <p>Hi! I am a Research Fellow in Natural Language Processing at the University of Birmingham’s <a href="https://www.birmingham.ac.uk/research/centre-for-artificial-intelligence-in-government">Centre for Artificial Intelligence in Government</a>. I earned my PhD at the Hertie School’s <a href="https://www.hertie-school.org/en/international-security">Centre for International Security</a> in Berlin.</p>
-<p>My <a href="research.html">research</a> at the intersection of international relations, political communication, and computational social science focuses on <span class="text-success"><strong>frontier technology governance</strong></span>, <span class="text-success"><strong>nonstate actors in global politics</strong></span>, and <span class="text-success"><strong>institutional opacity</strong></span>. This work is informed by previous experience outside of academia, which includes nonprofit work and a Fulbright English Teaching Assistantship.</p>
+<p>My <a href="research.html">research</a> at the intersection of international relations, political communication, and computational social science focuses on <span class="text-success"><strong>governance of emerging technologies</strong></span>, <span class="text-success"><strong>nonstate actors in global politics</strong></span>, and <span class="text-success"><strong>accountability for human rights violations</strong></span>. This work is informed by previous experience that includes nonprofit work and a Fulbright English Teaching Assistantship.</p>
 <!-- driven by an interest in understanding the role of nonstate actors in global politics and determinants of accountability in informationally opaque settings. Ongoing projects at the intersection of these two things include __frontier technology governance__, __digital publics__ under __platform disruption__, and  -->
 <!-- focuses on the <span class="text-success">__geopolitics of emerging technologies__</span> and <span class="text-success">__dynamics of political control__</span>. This work is informed by previous international experience, which includes work at nonprofits and a Fulbright English Teaching Assistantship.  -->
 <!-- There's no better way to learn about how international politics works than through navigating it firsthand.  -->
@@ -707,6 +707,111 @@ Allison Koh
 </div>
 </div>
 </div>
+<canvas id="ascii-bg" aria-hidden="true"></canvas>
+<script>
+(() => {
+  const c = document.getElementById('ascii-bg'), ctx = c.getContext('2d');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const shade = '.:-=+*#%@';
+  let W, H, globes = [], sparks = [], mouse = {x: -1e4, y: -1e4};
+  addEventListener('pointermove', e => { mouse.x = e.clientX; mouse.y = e.clientY; });
+  addEventListener('pointerleave', () => { mouse.x = mouse.y = -1e4; });
+  document.addEventListener('mouseleave', () => { mouse.x = mouse.y = -1e4; });
+  addEventListener('click', e => {
+    if (e.target.closest('a, button, input, textarea, nav, img')) return;
+    const g = spawn(false); g.x = e.clientX; g.y = e.clientY; g.target = g.r; g.r = 4; g.grow = 1;
+    globes.push(g); if (globes.length > 40) globes.shift();
+  });
+  function spawn(edge) {
+    const r = 14 + Math.random() * 22;
+    return { x: edge ? -r * 2 - Math.random() * W * 0.5 : Math.random() * W,
+             y: edge ? Math.random() * H - H * 0.3 : Math.random() * H,
+             r, rot: Math.random() * 6.28, spin: 0.004 + Math.random() * 0.008,
+             v: 0.15 + Math.random() * 0.25, dx: 0, dy: 0 };
+  }
+  const glyphs = ['*', '+', '·', '✦', '✧'];
+  function spark(edge) {
+    const fromLeft = Math.random() < 0.5;
+    return { x: edge && fromLeft ? -20 : Math.random() * W,
+             y: edge && !fromLeft ? -20 : Math.random() * H,
+             ch: glyphs[Math.floor(Math.random() * glyphs.length)],
+             size: 8 + Math.random() * 8, phase: Math.random() * 6.28,
+             v: 0.08 + Math.random() * 0.12, dx: 0, dy: 0 };
+  }
+  function drawSparks(col) {
+    for (const s of sparks) {
+      const twinkle = reduce ? 0.5 : (Math.sin(s.phase) + 1) / 2;
+      ctx.font = s.size + 'px "Courier New", monospace';
+      ctx.fillStyle = col(0.1 + twinkle * 0.25);
+      ctx.fillText(s.ch, s.x, s.y);
+      if (reduce) continue;
+      const mx = s.x - mouse.x, my = s.y - mouse.y, md = Math.hypot(mx, my);
+      if (md < 140 && md > 0) { const f = (1 - md / 140) * 0.6; s.dx += mx / md * f; s.dy += my / md * f; }
+      s.dx *= 0.93; s.dy *= 0.93;
+      s.x += s.v + s.dx; s.y += s.v * 0.6 + s.dy; s.phase += 0.03;
+    }
+    sparks = sparks.map(s => (s.x > W + 20 || s.y > H + 20) ? spark(true) : s);
+  }
+  function resize() {
+    W = c.width = innerWidth; H = c.height = innerHeight;
+    globes = Array.from({length: Math.max(6, Math.round(W * H / 90000))}, () => spawn(false));
+    sparks = Array.from({length: globes.length * 3}, () => spark(false));
+  }
+  function drawGlobe(g, col) {
+    const step = 7; ctx.font = '9px "Courier New", monospace';
+    for (let y = -g.r; y <= g.r; y += step) for (let x = -g.r; x <= g.r; x += step) {
+      const d = x * x + y * y; if (d > g.r * g.r) continue;
+      const z = Math.sqrt(g.r * g.r - d);
+      const lon = Math.atan2(x, z) + g.rot, lat = Math.asin(y / g.r);
+      const grid = (Math.abs(Math.sin(lon * 4)) < 0.25 || Math.abs(Math.sin(lat * 4)) < 0.2);
+      const light = (z / g.r) * 0.7 + (grid ? 0.3 : 0);
+      ctx.fillStyle = col(0.08 + light * 0.18);
+      ctx.fillText(shade[Math.min(shade.length - 1, Math.floor(light * shade.length))], g.x + x, g.y + y);
+    }
+  }
+  function frame() {
+    const dark = document.body.classList.contains('quarto-dark');
+    const col = a => dark ? `rgba(200,240,210,${a})` : `rgba(40,110,70,${a})`;
+    ctx.clearRect(0, 0, W, H);
+    // sparse dotted links between nearby globes
+    ctx.setLineDash([2, 6]); ctx.lineWidth = 1;
+    for (let i = 0; i < globes.length; i++) for (let j = i + 1; j < globes.length; j++) {
+      const a = globes[i], b = globes[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+      if (d < 180) { ctx.strokeStyle = col(0.12 * (1 - d / 180));
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+    }
+    // dotted links from cursor to nearby globes
+    for (const g of globes) {
+      const d = Math.hypot(g.x - mouse.x, g.y - mouse.y);
+      if (d < 220) { ctx.strokeStyle = col(0.3 * (1 - d / 220));
+        ctx.beginPath(); ctx.moveTo(mouse.x, mouse.y); ctx.lineTo(g.x, g.y); ctx.stroke(); }
+    }
+    drawSparks(col);
+    for (const g of globes) {
+      drawGlobe(g, col);
+      if (reduce) continue;
+      const mx = g.x - mouse.x, my = g.y - mouse.y, md = Math.hypot(mx, my);
+      // gentle push away from cursor, spin faster when near
+      if (md < 140 && md > 0) { const f = (1 - md / 140) * 0.6; g.dx += mx / md * f; g.dy += my / md * f; }
+      g.dx *= 0.93; g.dy *= 0.93;
+      if (g.grow && g.r < g.target) g.r += 0.5;
+      g.x += g.v + g.dx; g.y += g.v * 0.6 + g.dy;
+      g.rot += g.spin * (md < 140 ? 4 : 1);
+    }
+    globes = globes.map(g => (g.x - g.r > W || g.y - g.r > H) ? spawn(true) : g);
+    if (!reduce) requestAnimationFrame(frame);
+  }
+  addEventListener('resize', resize);
+  resize(); frame();
+})();
+</script>
+<!-- Homepage only: swap the footer icons for a visitor counter -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const right = document.querySelector('.nav-footer-right');
+  if (right) right.innerHTML = '<a href="https://88x31.lol"><img src="https://88x31.lol/counter2.gif" alt="Visitor counter" width="88" height="31"></a>';
+});
+</script>
 
 
 
@@ -1279,38 +1384,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p><a href="https://creativecommons.org/licenses/by/4.0/"><i class="fa-brands fa-creative-commons" aria-label="creative-commons"></i></a> Allison Koh 2026 • Made with <i class="fa-brands fa-r-project" aria-label="r-project"></i> and <a href="https://quarto.org/">Quarto</a></p>
-</div>   
-    <div class="nav-footer-center">
       &nbsp;
-    </div>
+    </div>   
+    <div class="nav-footer-center">
+<p><a href="https://creativecommons.org/licenses/by/4.0/"><i class="fa-brands fa-creative-commons" aria-label="creative-commons"></i></a> Allison Koh 2026 • Made with <i class="fa-brands fa-r-project" aria-label="r-project"></i> and <a href="https://quarto.org/">Quarto</a></p>
+</div>
     <div class="nav-footer-right">
-      <ul class="footer-items list-unstyled">
-    <li class="nav-item compact">
-    <a class="nav-link" href="mailto:a.w.koh@bham.ac.uk">
-      <i class="bi bi-envelope" role="img" aria-label="email">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/allisonwkoh" rel="me">
-      <i class="bi bi-twitter" role="img" aria-label="twitter">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/allisonkoh" rel="me">
-      <i class="bi bi-github" role="img" aria-label="github">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/allisonkoh/" rel="me">
-      <i class="bi bi-linkedin" role="img" aria-label="linkedin">
-</i> 
-    </a>
-  </li>  
-</ul>
+      &nbsp;
     </div>
   </div>
 </footer>
