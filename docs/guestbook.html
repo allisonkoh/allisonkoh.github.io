@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.5.57">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Guestbook – Dr.&nbsp;Allison Koh</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./sdv_portrait_logo.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark.min.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-GXQP8QQQSR"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-GXQP8QQQSR', { 'anonymize_ip': true});
+</script>
+<style type="text/css">
+/* Pixel cursors: Studio Cursor "Pixel" pack (CC0), recoloured
+   https://studiocursor.com/cursors/pixel/ */
+body { cursor: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAo0lEQVR4nO2WMQ6AIAxFweg1nFhYGb1/GF1dnLgGA05dEIImpS3GNxIIn0cJ1S6GpArsy6pL49hMFJs8CmCNV9Z4vgBcVAO4GFKtPkgCUHELkNdCbxPyDABUJuQaAHqbkG8A6GViHAMAtonxDABYvye7gfntguPcUAOMYyA/OVbPKM9AftLefaIcA63qBhPfewW1aqboiJWSYKA1AfvOc9gN/FzqOkqgzfoGGwAAAABJRU5ErkJggg==) 1 1, auto; }
+a, button, summary, [role="button"], .dropdown-toggle, a * { cursor: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAArUlEQVR4nGNkIACMfj/6j0/+HKscIyEz8AEmSjRTA7AQq1BT5RgK//odK6o4YMBDYNQBow4gOhfgArjKCWLLh6EfArjKB2JDZuiHAC5AbMgMnhAgVOtRC8BCBhYigycEYIBWtR4uMOAhAM+T6GkAPSSoDQZNGsAor+kVEoM3BGCA1iEx+EMABqgdEujlyuAPARigNCTQfQ5rFwx4CBDdHoC5mNJac/i0iIZN3xAAwbZHfjnoUO0AAAAASUVORK5CYII=) 11 2, pointer !important; }
+input, textarea { cursor: text; }
+</style>
+
+                                                
+                                            
+<!--Rainbow hyperlink--> 
+<script type="text/javascript">
+
+ //<![CDATA[
+
+ var rate = 20;
+
+ if (document.getElementById)
+  window.onerror=new Function("return true")
+
+ var objActive;  // The object which event occured in
+  var act = 0;    // Flag during the action
+  var elmH = 0;   // Hue
+  var elmS = 128; // Saturation
+  var elmV = 255; // Value
+  var clrOrg;     // A color before the change
+  var TimerID;    // Timer ID
+
+ if (document.all) {
+  document.onmouseover = doRainbowAnchor;
+  document.onmouseout = stopRainbowAnchor;
+  }
+  else if (document.getElementById) {
+  document.captureEvents(Event.MOUSEOVER | Event.MOUSEOUT);
+  document.onmouseover = Mozilla_doRainbowAnchor;
+  document.onmouseout = Mozilla_stopRainbowAnchor;
+  }
+
+ function doRainbow(obj)
+  {
+  if (act == 0) {
+  act = 1;
+  if (obj)
+  objActive = obj;
+  else
+  objActive = event.srcElement;
+  clrOrg = objActive.style.color;
+  TimerID = setInterval("ChangeColor()",100);
+  }
+  }
+
+
+ function stopRainbow()
+  {
+  if (act) {
+  objActive.style.color = clrOrg;
+  clearInterval(TimerID);
+  act = 0;
+  }
+  }
+
+
+ function doRainbowAnchor()
+  {
+  if (act == 0) {
+  var obj = event.srcElement;
+  while (obj.tagName != 'A' && obj.tagName != 'BODY') {
+  obj = obj.parentElement;
+  if (obj.tagName == 'A' || obj.tagName == 'BODY')
+  break;
+  }
+
+ if (obj.tagName == 'A' && obj.href != '') {
+  objActive = obj;
+  act = 1;
+  clrOrg = objActive.style.color;
+  TimerID = setInterval("ChangeColor()",100);
+  }
+  }
+  }
+
+
+ function stopRainbowAnchor()
+  {
+  if (act) {
+  if (objActive.tagName == 'A') {
+  objActive.style.color = clrOrg;
+  clearInterval(TimerID);
+  act = 0;
+  }
+  }
+  }
+
+
+ function Mozilla_doRainbowAnchor(e)
+  {
+  if (act == 0) {
+  obj = e.target;
+  while (obj.nodeName != 'A' && obj.nodeName != 'BODY') {
+  obj = obj.parentNode;
+  if (obj.nodeName == 'A' || obj.nodeName == 'BODY')
+  break;
+  }
+
+ if (obj.nodeName == 'A' && obj.href != '') {
+  objActive = obj;
+  act = 1;
+  clrOrg = obj.style.color;
+  TimerID = setInterval("ChangeColor()",100);
+  }
+  }
+  }
+
+
+ function Mozilla_stopRainbowAnchor(e)
+  {
+  if (act) {
+  if (objActive.nodeName == 'A') {
+  objActive.style.color = clrOrg;
+  clearInterval(TimerID);
+  act = 0;
+  }
+  }
+  }
+
+
+ function ChangeColor()
+  {
+  objActive.style.color = makeColor();
+  }
+
+
+ function makeColor()
+  {
+  // Don't you think Color Gamut to look like Rainbow?
+
+ // HSVtoRGB
+  if (elmS == 0) {
+  elmR = elmV;    elmG = elmV;    elmB = elmV;
+  }
+  else {
+  t1 = elmV;
+  t2 = (255 - elmS) * elmV / 255;
+  t3 = elmH % 60;
+  t3 = (t1 - t2) * t3 / 60;
+
+ if (elmH < 60) {
+  elmR = t1;  elmB = t2;  elmG = t2 + t3;
+  }
+  else if (elmH < 120) {
+  elmG = t1;  elmB = t2;  elmR = t1 - t3;
+  }
+  else if (elmH < 180) {
+  elmG = t1;  elmR = t2;  elmB = t2 + t3;
+  }
+  else if (elmH < 240) {
+  elmB = t1;  elmR = t2;  elmG = t1 - t3;
+  }
+  else if (elmH < 300) {
+  elmB = t1;  elmG = t2;  elmR = t2 + t3;
+  }
+  else if (elmH < 360) {
+  elmR = t1;  elmG = t2;  elmB = t1 - t3;
+  }
+  else {
+  elmR = 0;   elmG = 0;   elmB = 0;
+  }
+  }
+
+ elmR = Math.floor(elmR).toString(16);
+  elmG = Math.floor(elmG).toString(16);
+  elmB = Math.floor(elmB).toString(16);
+  if (elmR.length == 1)    elmR = "0" + elmR;
+  if (elmG.length == 1)    elmG = "0" + elmG;
+  if (elmB.length == 1)    elmB = "0" + elmB;
+
+ elmH = elmH + rate;
+  if (elmH >= 360)
+  elmH = 0;
+
+ return '#' + elmR + elmG + elmB;
+  }
+
+
+
+ //]]>
+
+ </script>
+
+<!-- Ghost cursor trail: https://github.com/tholman/cursor-effects (MIT) -->
+<script type="module">
+  import { ghostCursor, bubbleCursor } from "https://unpkg.com/cursor-effects@1.0.18/dist/esm.js";
+  let trail, isDark;
+  function setTrail() {
+    const dark = document.body.classList.contains("quarto-dark");
+    if (dark === isDark) return;
+    isDark = dark;
+    if (trail) trail.destroy();
+    trail = dark
+      ? new ghostCursor({ image: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAo0lEQVR4nO2WMQ6AIAxFweg1nFhYGb1/GF1dnLgGA05dEIImpS3GNxIIn0cJ1S6GpArsy6pL49hMFJs8CmCNV9Z4vgBcVAO4GFKtPkgCUHELkNdCbxPyDABUJuQaAHqbkG8A6GViHAMAtonxDABYvye7gfntguPcUAOMYyA/OVbPKM9AftLefaIcA63qBhPfewW1aqboiJWSYKA1AfvOc9gN/FzqOkqgzfoGGwAAAABJRU5ErkJggg==" })
+      : new bubbleCursor({ fillColor: "#d8f1ff", strokeColor: "#0a7bd6" });
+  }
+  // Skip the trail on touchscreens: it redraws on every finger move and makes scrolling laggy
+  if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+  setTrail();
+  new MutationObserver(setTrail).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+  }
+</script>
+
+<!-- Animated ASCII globes/sparkles background on every page (moved from index.qmd) -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+(() => {
+  const c = document.createElement('canvas'); c.id = 'ascii-bg'; c.setAttribute('aria-hidden', 'true'); document.body.prepend(c);
+  const ctx = c.getContext('2d');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const shade = '.:-=+*#%@';
+  let W, H, globes = [], sparks = [], mouse = {x: -1e4, y: -1e4};
+  addEventListener('pointermove', e => { mouse.x = e.clientX; mouse.y = e.clientY; });
+  addEventListener('pointerleave', () => { mouse.x = mouse.y = -1e4; });
+  document.addEventListener('mouseleave', () => { mouse.x = mouse.y = -1e4; });
+  addEventListener('click', e => {
+    if (e.target.closest('a, button, input, textarea, nav, img')) return;
+    const g = spawn(false); g.x = e.clientX; g.y = e.clientY; g.target = g.r; g.r = 4; g.grow = 1;
+    globes.push(g); if (globes.length > 40) globes.shift();
+  });
+  function spawn(edge) {
+    const r = 14 + Math.random() * 22;
+    return { x: edge ? -r * 2 - Math.random() * W * 0.5 : Math.random() * W,
+             y: edge ? Math.random() * H - H * 0.3 : Math.random() * H,
+             r, rot: Math.random() * 6.28, spin: 0.004 + Math.random() * 0.008,
+             v: 0.15 + Math.random() * 0.25, dx: 0, dy: 0 };
+  }
+  const glyphs = ['*', '+', '·', '✦', '✧'];
+  function spark(edge) {
+    const fromLeft = Math.random() < 0.5;
+    return { x: edge && fromLeft ? -20 : Math.random() * W,
+             y: edge && !fromLeft ? -20 : Math.random() * H,
+             ch: glyphs[Math.floor(Math.random() * glyphs.length)],
+             size: 8 + Math.random() * 8, phase: Math.random() * 6.28,
+             v: 0.08 + Math.random() * 0.12, dx: 0, dy: 0 };
+  }
+  function drawSparks(col) {
+    for (const s of sparks) {
+      const twinkle = reduce ? 0.5 : (Math.sin(s.phase) + 1) / 2;
+      ctx.font = s.size + 'px "Courier New", monospace';
+      ctx.fillStyle = col(0.1 + twinkle * 0.25);
+      ctx.fillText(s.ch, s.x, s.y);
+      if (reduce) continue;
+      const mx = s.x - mouse.x, my = s.y - mouse.y, md = Math.hypot(mx, my);
+      if (md < 140 && md > 0) { const f = (1 - md / 140) * 0.6; s.dx += mx / md * f; s.dy += my / md * f; }
+      s.dx *= 0.93; s.dy *= 0.93;
+      s.x += s.v + s.dx; s.y += s.v * 0.6 + s.dy; s.phase += 0.03;
+    }
+    sparks = sparks.map(s => (s.x > W + 20 || s.y > H + 20) ? spark(true) : s);
+  }
+  function resize() {
+    W = c.width = innerWidth; H = c.height = innerHeight;
+    globes = Array.from({length: Math.max(6, Math.round(W * H / 90000))}, () => spawn(false));
+    sparks = Array.from({length: globes.length * 3}, () => spark(false));
+  }
+  function drawGlobe(g, col) {
+    const step = 7; ctx.font = '9px "Courier New", monospace';
+    for (let y = -g.r; y <= g.r; y += step) for (let x = -g.r; x <= g.r; x += step) {
+      const d = x * x + y * y; if (d > g.r * g.r) continue;
+      const z = Math.sqrt(g.r * g.r - d);
+      const lon = Math.atan2(x, z) + g.rot, lat = Math.asin(y / g.r);
+      const grid = (Math.abs(Math.sin(lon * 4)) < 0.25 || Math.abs(Math.sin(lat * 4)) < 0.2);
+      const light = (z / g.r) * 0.7 + (grid ? 0.3 : 0);
+      ctx.fillStyle = col(0.08 + light * 0.18);
+      ctx.fillText(shade[Math.min(shade.length - 1, Math.floor(light * shade.length))], g.x + x, g.y + y);
+    }
+  }
+  function drawBubble(g) {
+    const grad = ctx.createRadialGradient(g.x - g.r * 0.35, g.y - g.r * 0.35, g.r * 0.1, g.x, g.y, g.r);
+    grad.addColorStop(0, 'rgba(255,255,255,0.75)');
+    grad.addColorStop(0.55, 'rgba(95,199,245,0.18)');
+    grad.addColorStop(1, 'rgba(10,123,214,0.45)');
+    ctx.fillStyle = grad; ctx.beginPath(); ctx.arc(g.x, g.y, g.r, 0, 6.283); ctx.fill();
+    ctx.fillStyle = 'rgba(255,255,255,0.9)'; ctx.beginPath();
+    ctx.ellipse(g.x - g.r * 0.38, g.y - g.r * 0.42, g.r * 0.24, g.r * 0.13, -0.7, 0, 6.283); ctx.fill();
+  }
+  function frame() {
+    const dark = document.body.classList.contains('quarto-dark');
+    const col = a => dark ? `rgba(200,240,210,${a})` : `rgba(0,71,160,${a})`;
+    ctx.clearRect(0, 0, W, H);
+    // sparse dotted links between nearby globes
+    ctx.setLineDash([2, 6]); ctx.lineWidth = 1;
+    for (let i = 0; i < globes.length; i++) for (let j = i + 1; j < globes.length; j++) {
+      const a = globes[i], b = globes[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+      if (d < 180) { ctx.strokeStyle = col(0.12 * (1 - d / 180));
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+    }
+    // dotted links from cursor to nearby globes
+    for (const g of globes) {
+      const d = Math.hypot(g.x - mouse.x, g.y - mouse.y);
+      if (d < 220) { ctx.strokeStyle = col(0.3 * (1 - d / 220));
+        ctx.beginPath(); ctx.moveTo(mouse.x, mouse.y); ctx.lineTo(g.x, g.y); ctx.stroke(); }
+    }
+    drawSparks(col);
+    for (const g of globes) {
+      if (dark) drawGlobe(g, col); else drawBubble(g);
+      if (reduce) continue;
+      const mx = g.x - mouse.x, my = g.y - mouse.y, md = Math.hypot(mx, my);
+      // gentle push away from cursor, spin faster when near
+      if (md < 140 && md > 0) { const f = (1 - md / 140) * 0.6; g.dx += mx / md * f; g.dy += my / md * f; }
+      g.dx *= 0.93; g.dy *= 0.93;
+      if (g.grow && g.r < g.target) g.r += 0.5;
+      g.x += g.v + g.dx; g.y += g.v * 0.6 + g.dy;
+      g.rot += g.spin * (md < 140 ? 4 : 1);
+    }
+    globes = globes.map(g => (g.x - g.r > W || g.y - g.r > H) ? spawn(true) : g);
+    if (!reduce) requestAnimationFrame(frame);
+  }
+  addEventListener('resize', resize);
+  resize(); frame();
+})();
+});
+</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./allisonkoh_dotgothic_dark.png" alt="" class="navbar-logo">
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="./bio.html">
+ <span class="dropdown-text">Bio</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./files/Koh_CV.pdf" target="_blank">
+ <span class="dropdown-text">CV</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./now.html">
+ <span class="dropdown-text">Now</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-resources" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Resources</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-resources">    
+        <li>
+    <a class="dropdown-item" href="./resources.html">
+ <span class="dropdown-text">Overview</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./resources_ai.html">
+ <span class="dropdown-text">AI</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./resources_python.html">
+ <span class="dropdown-text">Python</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./resources_quarto.html">
+ <span class="dropdown-text">Quarto</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./resources_r.html">
+ <span class="dropdown-text">R</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./resources_other.html">
+ <span class="dropdown-text">Other <br></span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link active" href="./guestbook.html" aria-current="page"> 
+<span class="menu-text">Guestbook</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-contact" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Contact</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-contact">    
+        <li>
+    <a class="dropdown-item" href="mailto:a.w.koh@bham.ac.uk">
+ <span class="dropdown-text">Email</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://www.linkedin.com/in/allisonkoh/" rel="me">
+ <span class="dropdown-text">LinkedIn</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Guestbook</h1>
+</div>
+
+
+
+<div class="quarto-title-meta column-page">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Thanks for dropping by! Feel free to leave a message to say hi, things you like about my corner of the internet, and/or nice things about me as a colleague if you happen to know me professionally.</p>
+<!-- Guestbook Script -->
+<script defer="" src="https://guestbooks.meadow.cafe/resources/js/embed_script/6904/script.js"></script>
+<!-- Guestbook Form -->
+<div id="guestbooks___guestbook-form-container">
+  <form id="guestbooks___guestbook-form" action="https://guestbooks.meadow.cafe/guestbook/6904/submit" method="post">
+    <div class="guestbooks___input-container">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your Name" required="">
+    </div>
+    <div class="guestbooks___input-container">
+      <label for="website">Website (optional)</label>
+      <input type="url" id="website" name="website" placeholder="Website (optional)">
+    </div>
+    
+<div class="guestbooks___input-container">
+    <label for="email">Email (optional)</label>
+    <input type="email" id="email" name="email" maxlength="254" aria-describedby="guestbooks___email-help">
+    <small id="guestbooks___email-help">Only the guestbook owner can see your email address.</small>
+</div>
+
+    <div id="guestbooks___challenge-answer-container"></div>
+    <div class="guestbooks___input-container">
+      <label for="text">Message</label>
+      <textarea id="text" name="text" placeholder="Leave your message here..." rows="4" style="width: 100%; box-sizing: border-box; resize: vertical;" required=""></textarea>
+    </div>
+    <div id="guestbooks___pow-status"></div>
+    <button type="submit">Sign Guestbook</button>
+    <div id="guestbooks___error-message"></div>
+  </form>
+</div>
+<!-- Attribution (optional but appreciated!) -->
+<div id="guestbooks___guestbook-made-with" style="text-align: right; margin-top: 10px;">
+  <small>Powered by <a href="https://guestbooks.meadow.cafe" target="_blank">Guestbooks</a></small>
+</div>
+<!-- Messages Section -->
+<hr style="margin: 2em 0;">
+<h3 id="guestbooks___guestbook-messages-header" class="anchored">Messages</h3>
+<div id="guestbooks___guestbook-messages-container"></div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const disableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'prefetch';
+    }
+  }
+  const enableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'stylesheet';
+    }
+  }
+  const manageTransitions = (selector, allowTransitions) => {
+    const els = window.document.querySelectorAll(selector);
+    for (let i=0; i < els.length; i++) {
+      const el = els[i];
+      if (allowTransitions) {
+        el.classList.remove('notransition');
+      } else {
+        el.classList.add('notransition');
+      }
+    }
+  }
+  const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+    const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+    const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+    let newTheme = '';
+    if(darkModeDefault) {
+      newTheme = isAlternate ? baseTheme : alternateTheme;
+    } else {
+      newTheme = isAlternate ? alternateTheme : baseTheme;
+    }
+    const changeGiscusTheme = () => {
+      // From: https://github.com/giscus/giscus/issues/336
+      const sendMessage = (message) => {
+        const iframe = document.querySelector('iframe.giscus-frame');
+        if (!iframe) return;
+        iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+      }
+      sendMessage({
+        setConfig: {
+          theme: newTheme
+        }
+      });
+    }
+    const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+    if (isGiscussLoaded) {
+      changeGiscusTheme();
+    }
+  }
+  const toggleColorMode = (alternate) => {
+    // Switch the stylesheets
+    const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+    manageTransitions('#quarto-margin-sidebar .nav-link', false);
+    if (alternate) {
+      enableStylesheet(alternateStylesheets);
+      for (const sheetNode of alternateStylesheets) {
+        if (sheetNode.id === "quarto-bootstrap") {
+          toggleBodyColorMode(sheetNode);
+        }
+      }
+    } else {
+      disableStylesheet(alternateStylesheets);
+      toggleBodyColorPrimary();
+    }
+    manageTransitions('#quarto-margin-sidebar .nav-link', true);
+    // Switch the toggles
+    const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+    for (let i=0; i < toggles.length; i++) {
+      const toggle = toggles[i];
+      if (toggle) {
+        if (alternate) {
+          toggle.classList.add("alternate");     
+        } else {
+          toggle.classList.remove("alternate");
+        }
+      }
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455)
+    if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+      manageTransitions("body", false);
+      window.scrollTo(0, 1);
+      setTimeout(() => {
+        window.scrollTo(0, 0);
+        manageTransitions("body", true);
+      }, 40);  
+    }
+  }
+  const isFileUrl = () => { 
+    return window.location.protocol === 'file:';
+  }
+  const hasAlternateSentinel = () => {  
+    let styleSentinel = getColorSchemeSentinel();
+    if (styleSentinel !== null) {
+      return styleSentinel === "alternate";
+    } else {
+      return false;
+    }
+  }
+  const setStyleSentinel = (alternate) => {
+    const value = alternate ? "alternate" : "default";
+    if (!isFileUrl()) {
+      window.localStorage.setItem("quarto-color-scheme", value);
+    } else {
+      localAlternateSentinel = value;
+    }
+  }
+  const getColorSchemeSentinel = () => {
+    if (!isFileUrl()) {
+      const storageValue = window.localStorage.getItem("quarto-color-scheme");
+      return storageValue != null ? storageValue : localAlternateSentinel;
+    } else {
+      return localAlternateSentinel;
+    }
+  }
+  const darkModeDefault = true;
+  let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+  // Dark / light mode switch
+  window.quartoToggleColorScheme = () => {
+    // Read the current dark / light value 
+    let toAlternate = !hasAlternateSentinel();
+    toggleColorMode(toAlternate);
+    setStyleSentinel(toAlternate);
+    toggleGiscusIfUsed(toAlternate, darkModeDefault);
+  };
+  // Ensure there is a toggle, if there isn't float one in the top right
+  if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+    const a = window.document.createElement('a');
+    a.classList.add('top-right');
+    a.classList.add('quarto-color-scheme-toggle');
+    a.href = "";
+    a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+    const i = window.document.createElement("i");
+    i.classList.add('bi');
+    a.appendChild(i);
+    window.document.body.appendChild(a);
+  }
+  // Switch to dark mode if need be
+  if (hasAlternateSentinel()) {
+    toggleColorMode(true);
+  } else {
+    toggleColorMode(false);
+  }
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      // TODO in 1.5, we should make sure this works without a callout special case
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p><a href="https://creativecommons.org/licenses/by/4.0/"><i class="fa-brands fa-creative-commons" aria-label="creative-commons"></i></a> Allison Koh 2026 • Made with <i class="fa-brands fa-r-project" aria-label="r-project"></i> and <a href="https://quarto.org/">Quarto</a></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

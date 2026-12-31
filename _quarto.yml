@@ -35,16 +35,10 @@ website:
           target: _blank
         - href: now.qmd
           text: Now
-      - text: Research
-        menu:
-        - href: research.qmd
-          text: Publications 
-      - text: Teaching
-        menu: 
-          - href: teaching.qmd
-            text: Overview
-          - href: sswpm.qmd
-            text: Summer School for Women in Political Methodology
+      - href: research.qmd
+        text: Research
+      - href: teaching.qmd
+        text: Teaching
       - text: Resources 
         menu:
         - href: resources.qmd
@@ -59,6 +53,8 @@ website:
           text: R
         - href: resources_other.qmd
           text: Other <br>
+      - href: guestbook.qmd
+        text: Guestbook
       - text: Contact
         menu: 
         - text: Email

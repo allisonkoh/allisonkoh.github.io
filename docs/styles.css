@@ -147,3 +147,22 @@ body > canvas:not(#ascii-bg) { z-index: 9999; } /* keep cursor trails above the 
 @media (max-width: 991px), (pointer: coarse) {
   body.quarto-light { background-attachment: scroll !important; }
 }
+
+/* Navbar: small underline on hover instead of dropdown arrows (after hertiecodingclub.com) */
+.navbar a.nav-link { position: relative; }
+.navbar a.nav-link::after {
+  content: "" !important; border: 0 !important; display: block !important;
+  position: absolute; left: 0; right: 0; bottom: 0; margin: auto;
+  width: 0; height: 2px; background: #ff4fb0; transition: width .4s;
+}
+body.quarto-light .navbar a.nav-link::after { background: #0047A0; }
+.navbar a.nav-link:hover::after, .navbar a.nav-link:focus-visible::after,
+.navbar a.nav-link.show::after { width: 70%; }
+@media (prefers-reduced-motion: reduce) { .navbar a.nav-link::after { transition: none; } }
+
+/* Guestbook form: readable labels and placeholder text in dark mode */
+body.quarto-dark #guestbooks___guestbook-form-container label,
+body.quarto-dark #guestbooks___guestbook-form-container small { color: #ffffff; }
+body.quarto-dark #guestbooks___guestbook-form-container :is(input, textarea)::placeholder { color: rgba(255,255,255,0.75); opacity: 1; }
+body.quarto-dark #guestbooks___guestbook-form-container :is(input, textarea) { color: #ffffff; }
+body.quarto-dark #guestbooks___guestbook-form-container button { color: #ffffff; border: 1px solid #ffffff; background: transparent; }
